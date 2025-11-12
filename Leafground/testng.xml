@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Leaf.test.Windowhandle"/>
+      <class name="Leaf.test.Textfieldtest2"/>
+      <class name="Leaf.test.Alertpromptdialog"/>
+      <class name="Leaf.test.Findpostionofbutton"/>
+      <class name="Leaf.test.Buttonhovercolour"/>
+      <class name="Leaf.test.Buttontest1"/>
+      <class name="Leaf.test.Dropdowntest"/>
+      <class name="Leaf.test.FrameInsideNested"/>
+      <class name="Leaf.test.Alerttest"/>
+      <class name="Leaf.test.Textfiledtest"/>
+      <class name="Leaf.test.Getcolourfrombutton"/>
+      <class name="Leaf.test.Drapanddroptest"/>
+      <class name="Leaf.test.SweetmodeldialogAlert"/>
+      <class name="Leaf.test.Simplesweetalert"/>
+      <class name="Leaf.test.Authtest"/>
+      <class name="Leaf.test.Closethechildwindow"/>
+      <class name="Leaf.test.Frameinside"/>
+      <class name="Leaf.test.Framecount"/>
+      <class name="Leaf.test.Findthesizeofbutton"/>
+      <class name="Leaf.test.Homepageviews"/>
+      <class name="Leaf.test.handlessimpledialogtest"/>
+      <class name="Leaf.test.Countthewindowstest"/>
+      <class name="Leaf.test.ConfirmbuttonDisableornot"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

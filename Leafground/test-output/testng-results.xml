@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="23" passed="21" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-12T20:34:00 IST" name="Suite" finished-at="2025-11-12T20:36:15 IST" duration-ms="134920">
+    <groups>
+    </groups>
+    <test started-at="2025-11-12T20:34:00 IST" name="Test" finished-at="2025-11-12T20:36:15 IST" duration-ms="134920">
+      <class name="Leaf.test.Frameinside">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Frameinside@69453e37]" started-at="2025-11-12T20:35:21 IST" name="lanchthebrowser" finished-at="2025-11-12T20:35:23 IST" duration-ms="1763" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Insideframe()[pri:0, instance:Leaf.test.Frameinside@69453e37]" started-at="2025-11-12T20:35:23 IST" name="Insideframe" finished-at="2025-11-12T20:35:25 IST" duration-ms="1839" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Insideframe -->
+      </class> <!-- Leaf.test.Frameinside -->
+      <class name="Leaf.test.SweetmodeldialogAlert">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.SweetmodeldialogAlert@7c9d8e2]" started-at="2025-11-12T20:34:59 IST" name="lanchthebrowser" finished-at="2025-11-12T20:35:00 IST" duration-ms="1638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Sweetmodelalerttest()[pri:0, instance:Leaf.test.SweetmodeldialogAlert@7c9d8e2]" started-at="2025-11-12T20:35:00 IST" name="Sweetmodelalerttest" finished-at="2025-11-12T20:35:02 IST" duration-ms="1480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Sweetmodelalerttest -->
+      </class> <!-- Leaf.test.SweetmodeldialogAlert -->
+      <class name="Leaf.test.Drapanddroptest">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Drapanddroptest@37ceb1df]" started-at="2025-11-12T20:34:55 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:57 IST" duration-ms="1668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="draganddropfunction()[pri:0, instance:Leaf.test.Drapanddroptest@37ceb1df]" started-at="2025-11-12T20:34:57 IST" name="draganddropfunction" finished-at="2025-11-12T20:34:59 IST" duration-ms="1827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- draganddropfunction -->
+      </class> <!-- Leaf.test.Drapanddroptest -->
+      <class name="Leaf.test.handlessimpledialogtest">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.handlessimpledialogtest@7dc0f706]" started-at="2025-11-12T20:35:47 IST" name="lanchthebrowser" finished-at="2025-11-12T20:36:01 IST" duration-ms="13156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Alertcase()[pri:0, instance:Leaf.test.handlessimpledialogtest@7dc0f706]" started-at="2025-11-12T20:36:01 IST" name="Alertcase" finished-at="2025-11-12T20:36:02 IST" duration-ms="1179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Alertcase -->
+      </class> <!-- Leaf.test.handlessimpledialogtest -->
+      <class name="Leaf.test.Findthesizeofbutton">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Findthesizeofbutton@ae13544]" started-at="2025-11-12T20:35:28 IST" name="lanchthebrowser" finished-at="2025-11-12T20:35:29 IST" duration-ms="1891" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="sizeofbutton()[pri:0, instance:Leaf.test.Findthesizeofbutton@ae13544]" started-at="2025-11-12T20:35:29 IST" name="sizeofbutton" finished-at="2025-11-12T20:35:31 IST" duration-ms="1150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sizeofbutton -->
+      </class> <!-- Leaf.test.Findthesizeofbutton -->
+      <class name="Leaf.test.Dropdowntest">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Dropdowntest@55b0dcab]" started-at="2025-11-12T20:34:22 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:23 IST" duration-ms="1124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="dropdowntest()[pri:0, instance:Leaf.test.Dropdowntest@55b0dcab]" started-at="2025-11-12T20:34:23 IST" name="dropdowntest" finished-at="2025-11-12T20:34:25 IST" duration-ms="1673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdowntest -->
+      </class> <!-- Leaf.test.Dropdowntest -->
+      <class name="Leaf.test.Homepageviews">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Homepageviews@3d34d211]" started-at="2025-11-12T20:35:31 IST" name="lanchthebrowser" finished-at="2025-11-12T20:35:34 IST" duration-ms="3070" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Accesshomepageview()[pri:0, instance:Leaf.test.Homepageviews@3d34d211]" started-at="2025-11-12T20:35:34 IST" name="Accesshomepageview" finished-at="2025-11-12T20:35:47 IST" duration-ms="13718" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Accesshomepageview -->
+      </class> <!-- Leaf.test.Homepageviews -->
+      <class name="Leaf.test.Closethechildwindow">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Closethechildwindow@2002fc1d]" started-at="2025-11-12T20:35:11 IST" name="lanchthebrowser" finished-at="2025-11-12T20:35:13 IST" duration-ms="2199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Closechildwindows()[pri:0, instance:Leaf.test.Closethechildwindow@2002fc1d]" started-at="2025-11-12T20:35:13 IST" name="Closechildwindows" finished-at="2025-11-12T20:35:21 IST" duration-ms="7782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Closechildwindows -->
+      </class> <!-- Leaf.test.Closethechildwindow -->
+      <class name="Leaf.test.Buttonhovercolour">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Buttonhovercolour@7bedc48a]" started-at="2025-11-12T20:34:15 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:17 IST" duration-ms="1663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="hoverbuton()[pri:0, instance:Leaf.test.Buttonhovercolour@7bedc48a]" started-at="2025-11-12T20:34:17 IST" name="hoverbuton" finished-at="2025-11-12T20:34:18 IST" duration-ms="1152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- hoverbuton -->
+      </class> <!-- Leaf.test.Buttonhovercolour -->
+      <class name="Leaf.test.Authtest">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Authtest@6200f9cb]" started-at="2025-11-12T20:35:05 IST" name="lanchthebrowser" finished-at="2025-11-12T20:35:07 IST" duration-ms="2104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Auth()[pri:0, instance:Leaf.test.Authtest@6200f9cb]" started-at="2025-11-12T20:35:07 IST" name="Auth" finished-at="2025-11-12T20:35:11 IST" duration-ms="3786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Auth -->
+      </class> <!-- Leaf.test.Authtest -->
+      <class name="Leaf.test.Textfieldtest2">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Textfieldtest2@77f1baf5]" started-at="2025-11-12T20:34:07 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:08 IST" duration-ms="1110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Texttest()[pri:0, instance:Leaf.test.Textfieldtest2@77f1baf5]" started-at="2025-11-12T20:34:08 IST" name="Texttest" finished-at="2025-11-12T20:34:10 IST" duration-ms="2128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Texttest -->
+      </class> <!-- Leaf.test.Textfieldtest2 -->
+      <class name="Leaf.test.ConfirmbuttonDisableornot">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.ConfirmbuttonDisableornot@43c1b556]" started-at="2025-11-12T20:36:08 IST" name="lanchthebrowser" finished-at="2025-11-12T20:36:12 IST" duration-ms="3325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Buttonisdisabletestcase()[pri:0, instance:Leaf.test.ConfirmbuttonDisableornot@43c1b556]" started-at="2025-11-12T20:36:12 IST" name="Buttonisdisabletestcase" finished-at="2025-11-12T20:36:15 IST" duration-ms="3097" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Button is not disabled] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Button is not disabled] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:644)
+at Leaf.test.ConfirmbuttonDisableornot.Buttonisdisabletestcase(ConfirmbuttonDisableornot.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Buttonisdisabletestcase -->
+      </class> <!-- Leaf.test.ConfirmbuttonDisableornot -->
+      <class name="Leaf.test.Countthewindowstest">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Countthewindowstest@4009e306]" started-at="2025-11-12T20:36:02 IST" name="lanchthebrowser" finished-at="2025-11-12T20:36:04 IST" duration-ms="2003" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Countthewindows()[pri:0, instance:Leaf.test.Countthewindowstest@4009e306]" started-at="2025-11-12T20:36:04 IST" name="Countthewindows" finished-at="2025-11-12T20:36:08 IST" duration-ms="4520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Countthewindows -->
+      </class> <!-- Leaf.test.Countthewindowstest -->
+      <class name="Leaf.test.FrameInsideNested">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.FrameInsideNested@38afe297]" started-at="2025-11-12T20:34:25 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:27 IST" duration-ms="2029" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="FrameinsidenestedTest()[pri:0, instance:Leaf.test.FrameInsideNested@38afe297]" started-at="2025-11-12T20:34:27 IST" name="FrameinsidenestedTest" finished-at="2025-11-12T20:34:38 IST" duration-ms="11526" status="FAIL">
+          <exception class="org.openqa.selenium.InvalidSelectorException">
+            <message>
+              <![CDATA[invalid selector: An invalid or illegal selector was specified
+  (Session info: chrome=142.0.7444.134)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.30.0', revision: '509c7f17cc*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [240ecd4956b6ce2a545489e627118ddf, findElements {value=frame#2,iframe#2, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.134, chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55349}, goog:processID: 56484, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55349/devtoo..., se:cdpVersion: 142.0.7444.134, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 240ecd4956b6ce2a545489e627118ddf]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.InvalidSelectorException: invalid selector: An invalid or illegal selector was specified
+  (Session info: chrome=142.0.7444.134)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Build info: version: '4.30.0', revision: '509c7f17cc*'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [240ecd4956b6ce2a545489e627118ddf, findElements {value=frame#2,iframe#2, using=css selector}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.134, chrome: {chromedriverVersion: 142.0.7444.162 (c076baf266c..., userDataDir: C:\Users\USER\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55349}, goog:processID: 56484, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55349/devtoo..., se:cdpVersion: 142.0.7444.134, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 240ecd4956b6ce2a545489e627118ddf
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElements(ElementLocation.java:182)
+at org.openqa.selenium.remote.ElementLocation.findElements(ElementLocation.java:103)
+at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:381)
+at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:375)
+at org.openqa.selenium.remote.RemoteWebDriver$RemoteTargetLocator.frame(RemoteWebDriver.java:1121)
+at Leafpage.Framepage.Clicknestedframebutton(Framepage.java:35)
+at Leaf.test.FrameInsideNested.FrameinsidenestedTest(FrameInsideNested.java:20)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.InvalidSelectorException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FrameinsidenestedTest -->
+      </class> <!-- Leaf.test.FrameInsideNested -->
+      <class name="Leaf.test.Alerttest">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Alerttest@2df3b89c]" started-at="2025-11-12T20:34:38 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:40 IST" duration-ms="1317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Alertcase()[pri:0, instance:Leaf.test.Alerttest@2df3b89c]" started-at="2025-11-12T20:34:40 IST" name="Alertcase" finished-at="2025-11-12T20:34:41 IST" duration-ms="1851" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Alertcase -->
+      </class> <!-- Leaf.test.Alerttest -->
+      <class name="Leaf.test.Findpostionofbutton">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Findpostionofbutton@6c40365c]" started-at="2025-11-12T20:34:13 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:14 IST" duration-ms="1453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Positionbutton()[pri:0, instance:Leaf.test.Findpostionofbutton@6c40365c]" started-at="2025-11-12T20:34:14 IST" name="Positionbutton" finished-at="2025-11-12T20:34:15 IST" duration-ms="947" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Positionbutton -->
+      </class> <!-- Leaf.test.Findpostionofbutton -->
+      <class name="Leaf.test.Alertpromptdialog">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Alertpromptdialog@41a2befb]" started-at="2025-11-12T20:34:10 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:11 IST" duration-ms="1035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="PromptAlerttest()[pri:0, instance:Leaf.test.Alertpromptdialog@41a2befb]" started-at="2025-11-12T20:34:11 IST" name="PromptAlerttest" finished-at="2025-11-12T20:34:13 IST" duration-ms="1116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PromptAlerttest -->
+      </class> <!-- Leaf.test.Alertpromptdialog -->
+      <class name="Leaf.test.Textfiledtest">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Textfiledtest@23348b5d]" started-at="2025-11-12T20:34:41 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:44 IST" duration-ms="2995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Texttesclass()[pri:0, instance:Leaf.test.Textfiledtest@23348b5d]" started-at="2025-11-12T20:34:44 IST" name="Texttesclass" finished-at="2025-11-12T20:34:53 IST" duration-ms="8449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Texttesclass -->
+      </class> <!-- Leaf.test.Textfiledtest -->
+      <class name="Leaf.test.Buttontest1">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Buttontest1@131ef10]" started-at="2025-11-12T20:34:18 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:19 IST" duration-ms="1382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="confrimableclickbutton()[pri:0, instance:Leaf.test.Buttontest1@131ef10]" started-at="2025-11-12T20:34:19 IST" name="confrimableclickbutton" finished-at="2025-11-12T20:34:22 IST" duration-ms="2714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confrimableclickbutton -->
+      </class> <!-- Leaf.test.Buttontest1 -->
+      <class name="Leaf.test.Framecount">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Framecount@6f4a47c7]" started-at="2025-11-12T20:35:25 IST" name="lanchthebrowser" finished-at="2025-11-12T20:35:26 IST" duration-ms="1757" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="CountAFrane()[pri:0, instance:Leaf.test.Framecount@6f4a47c7]" started-at="2025-11-12T20:35:26 IST" name="CountAFrane" finished-at="2025-11-12T20:35:28 IST" duration-ms="1197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CountAFrane -->
+      </class> <!-- Leaf.test.Framecount -->
+      <class name="Leaf.test.Getcolourfrombutton">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Getcolourfrombutton@70325e14]" started-at="2025-11-12T20:34:53 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:54 IST" duration-ms="1318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Getcolourfrombuttontest()[pri:0, instance:Leaf.test.Getcolourfrombutton@70325e14]" started-at="2025-11-12T20:34:54 IST" name="Getcolourfrombuttontest" finished-at="2025-11-12T20:34:55 IST" duration-ms="905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Getcolourfrombuttontest -->
+      </class> <!-- Leaf.test.Getcolourfrombutton -->
+      <class name="Leaf.test.Windowhandle">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Windowhandle@77c2494c]" started-at="2025-11-12T20:34:00 IST" name="lanchthebrowser" finished-at="2025-11-12T20:34:05 IST" duration-ms="4723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Windowhandletest()[pri:0, instance:Leaf.test.Windowhandle@77c2494c]" started-at="2025-11-12T20:34:05 IST" name="Windowhandletest" finished-at="2025-11-12T20:34:07 IST" duration-ms="2499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Windowhandletest -->
+      </class> <!-- Leaf.test.Windowhandle -->
+      <class name="Leaf.test.Simplesweetalert">
+        <test-method is-config="true" signature="lanchthebrowser()[pri:0, instance:Leaf.test.Simplesweetalert@20d525]" started-at="2025-11-12T20:35:02 IST" name="lanchthebrowser" finished-at="2025-11-12T20:35:04 IST" duration-ms="2054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lanchthebrowser -->
+        <test-method signature="Alertcase()[pri:0, instance:Leaf.test.Simplesweetalert@20d525]" started-at="2025-11-12T20:35:04 IST" name="Alertcase" finished-at="2025-11-12T20:35:05 IST" duration-ms="1300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Alertcase -->
+      </class> <!-- Leaf.test.Simplesweetalert -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
